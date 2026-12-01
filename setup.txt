@@ -9,8 +9,6 @@ PSU: Cooler Master MWE Gold 650W V3
 Case: Corsair 480T Airflow
 Monitor: AOC Q27G4F
 Keyboard: Keychron J2
-Switches: Akko Bittersweet
-Keycaps: Akko Dracula Kit (ASA)
 Mouse: Keychron M3 mini
 Mousepad: Logitech G240
 DAC: GraveAudio DA06 (CX31993)
